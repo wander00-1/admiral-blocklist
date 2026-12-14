@@ -3,6 +3,11 @@
 # Admiral rotates its modal host every few days. Date = first seen.
 # Not included: merequartz.com (detection pixel, already in common lists)
 
+# Before 2026-11-19 (date unknown, moved from manual deny list)
+hellounbox.com
+carbongarden.net
+goosebomb.com
+touristfuel.com
 # 2026-11-19
 cabstrategy.com
 # 2026-12-08
