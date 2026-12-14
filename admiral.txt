@@ -1,0 +1,17 @@
+# Admiral anti-adblock hosts (news.com.au and other News Corp sites)
+# Format: one domain per line (Pi-hole / AdGuard Home / uBlock compatible)
+# Admiral rotates its modal host every few days. Date = first seen.
+# Not included: merequartz.com (detection pixel, already in common lists)
+
+# 2026-11-19
+cabstrategy.com
+# 2026-12-08
+snofje0za8n8.cloud.run
+fishingheart.com
+succeedscene.com
+# 2026-12-11
+leadlatte.com
+# 2026-12-12
+pingiris.com
+# 2026-12-14
+spoonfulzine.com
