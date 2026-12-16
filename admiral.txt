@@ -20,3 +20,5 @@ leadlatte.com
 pingiris.com
 # 2026-12-14
 spoonfulzine.com
+# 2026-12-16
+wokenwords.com
